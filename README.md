@@ -70,6 +70,6 @@ flutter run
 
 > Add device screenshots inside `docs/screenshots/` and link them below once captured.
 
-| Dashboard | Activity | Add Transaction |
-| --- | --- | --- |
-| *Pending* | *Pending* | *Pending* |
+| Dashboard                                     | Activity                                        | Add Transaction                                           |
+|-----------------------------------------------|-------------------------------------------------|-----------------------------------------------------------|
+| ![Dashboard](docs/screenshots/dashboard.jpeg) | ![Activity](docs/screenshots/activity.jpeg)     | ![Add Transaction](docs/screenshots/add-transaction.jpeg) |
